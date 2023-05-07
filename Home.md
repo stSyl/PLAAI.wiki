@@ -3,4 +3,4 @@
 
 
 
-Link to ((LECTR))[https://github.com/stSyl/PLAAI/wiki/LECTR] here.
+Link to [(LECTR)](https://github.com/stSyl/PLAAI/wiki/LECTR) here.
