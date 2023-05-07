@@ -1,6 +1,4 @@
-### TEMPL
 # PLAAI pattern template
-### 
 
 Mnemonic:  A unique, five letter mnemonic label for quick reference and as a key for data management purposes. 
 
