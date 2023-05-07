@@ -1,7 +1,6 @@
-#PLAAI - A Pattern Language for AI-Augmented Instruction
-##Description
+#### PLAAI - A Pattern Language for AI-Augmented Instruction
+# Description
 
-***
-<span style="color:AA0000">Test</span>
 
-Some (text)[https://tinyurl.com/PLAAI-wp] here.
+
+Link to ((LECTR))[https://github.com/stSyl/PLAAI/wiki/LECTR] here.
